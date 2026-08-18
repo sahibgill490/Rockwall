@@ -3,1498 +3,2071 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Rockwall Dental Care | Family & Cosmetic Dentistry</title>
+
 <meta name="description" content="Rockwall Dental Care provides personalized family, restorative and cosmetic dentistry in Rockwall, Texas.">
 <meta name="theme-color" content="#f5f2ec">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
 
 :root{
---ink:#172522;
---muted:#66716e;
---cream:#f5f2ec;
---paper:#fbfaf7;
---sage:#b8c8bd;
---deep:#21443d;
---line:rgba(23,37,34,.13);
---white:#fff;
---serif:"Playfair Display",Georgia,serif;
---sans:"DM Sans",Arial,sans-serif;
+    --ink:#172522;
+    --muted:#66716e;
+    --cream:#f5f2ec;
+    --paper:#fbfaf7;
+    --sage:#b8c8bd;
+    --deep:#21443d;
+    --deep-dark:#16362f;
+    --line:rgba(23,37,34,.13);
+    --white:#fff;
+    --serif:"Playfair Display",Georgia,serif;
+    --sans:"DM Sans",Arial,sans-serif;
 }
 
-*{box-sizing:border-box;margin:0;padding:0}
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
 
-html{scroll-behavior:smooth}
+html{
+    scroll-behavior:smooth;
+}
 
 body{
-font-family:var(--sans);
-background:var(--paper);
-color:var(--ink);
-line-height:1.6;
-overflow-x:hidden;
+    font-family:var(--sans);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
 }
 
-a{text-decoration:none;color:inherit}
-button{font:inherit}
-img{max-width:100%;display:block}
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    font:inherit;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
 
 .container{
-width:min(1180px,calc(100% - 48px));
-margin:auto;
+    width:min(1180px,calc(100% - 48px));
+    margin:auto;
 }
 
+/* =========================
+   TOP BAR
+========================= */
+
 .topbar{
-background:var(--ink);
-color:#fff;
-min-height:42px;
-display:flex;
-align-items:center;
-font-size:13px;
+    background:var(--ink);
+    color:#fff;
+    min-height:42px;
+    display:flex;
+    align-items:center;
+    font-size:13px;
 }
 
 .topbar-inner{
-width:min(1180px,calc(100% - 48px));
-margin:auto;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
+    width:min(1180px,calc(100% - 48px));
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+.topbar a{
+    transition:.25s ease;
+}
+
+.topbar a:hover{
+    opacity:.75;
 }
 
 .topbar-right{
-display:flex;
-gap:24px;
+    display:flex;
+    gap:24px;
 }
 
+/* =========================
+   HEADER
+========================= */
+
 header{
-position:sticky;
-top:0;
-z-index:50;
-background:rgba(251,250,247,.94);
-backdrop-filter:blur(18px);
-border-bottom:1px solid var(--line);
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(251,250,247,.94);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--line);
 }
 
 .nav{
-height:86px;
-display:flex;
-align-items:center;
-justify-content:space-between;
+    height:86px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
 }
 
 .logo{
-display:flex;
-align-items:center;
-gap:13px;
+    display:flex;
+    align-items:center;
+    gap:13px;
 }
 
 .logo-mark{
-width:42px;
-height:42px;
-border:1px solid var(--deep);
-border-radius:50% 50% 50% 12px;
-transform:rotate(-8deg);
-display:grid;
-place-items:center;
-color:var(--deep);
-font-family:var(--serif);
-font-size:19px;
+    width:42px;
+    height:42px;
+    border:1px solid var(--deep);
+    border-radius:50% 50% 50% 12px;
+    transform:rotate(-8deg);
+    display:grid;
+    place-items:center;
+    color:var(--deep);
+    font-family:var(--serif);
+    font-size:19px;
 }
 
 .logo-text strong{
-display:block;
-font-size:16px;
-letter-spacing:.06em;
-text-transform:uppercase;
+    display:block;
+    font-size:16px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
 }
 
 .logo-text span{
-font-size:10px;
-color:var(--muted);
-letter-spacing:.12em;
-text-transform:uppercase;
+    display:block;
+    font-size:10px;
+    color:var(--muted);
+    letter-spacing:.12em;
+    text-transform:uppercase;
 }
 
 .nav-links{
-display:flex;
-align-items:center;
-gap:34px;
-font-size:14px;
-font-weight:500;
+    display:flex;
+    align-items:center;
+    gap:34px;
+    font-size:14px;
+    font-weight:500;
 }
 
 .nav-links a{
-position:relative;
+    position:relative;
 }
 
-.nav-links a:after{
-content:"";
-position:absolute;
-bottom:-7px;
-left:0;
-width:0;
-height:1px;
-background:var(--deep);
-transition:.3s;
+.nav-links a:not(.nav-cta)::after{
+    content:"";
+    position:absolute;
+    bottom:-7px;
+    left:0;
+    width:0;
+    height:1px;
+    background:var(--deep);
+    transition:.3s;
 }
 
-.nav-links a:hover:after{width:100%}
+.nav-links a:not(.nav-cta):hover::after{
+    width:100%;
+}
 
 .nav-cta{
-background:var(--deep);
-color:#fff;
-padding:13px 20px;
-border-radius:3px;
-transition:.3s;
+    background:var(--deep);
+    color:#fff;
+    padding:13px 20px;
+    border-radius:3px;
+    transition:.3s;
 }
 
 .nav-cta:hover{
-transform:translateY(-2px);
-background:#16362f;
+    transform:translateY(-2px);
+    background:var(--deep-dark);
 }
 
 .menu{
-display:none;
-border:0;
-background:none;
-font-size:27px;
-cursor:pointer;
+    display:none;
+    border:0;
+    background:none;
+    font-size:27px;
+    cursor:pointer;
+    color:var(--ink);
+    line-height:1;
 }
+
+/* =========================
+   HERO
+========================= */
 
 .hero{
-min-height:calc(100vh - 128px);
-position:relative;
-display:grid;
-align-items:center;
-overflow:hidden;
+    min-height:calc(100vh - 128px);
+    position:relative;
+    display:grid;
+    align-items:center;
+    overflow:hidden;
 }
 
-.hero:before{
-content:"";
-position:absolute;
-width:580px;
-height:580px;
-border-radius:50%;
-background:#dfe7e0;
-right:-180px;
-top:-180px;
-opacity:.65;
+.hero::before{
+    content:"";
+    position:absolute;
+    width:580px;
+    height:580px;
+    border-radius:50%;
+    background:#dfe7e0;
+    right:-180px;
+    top:-180px;
+    opacity:.65;
+    pointer-events:none;
 }
 
 .hero-grid{
-display:grid;
-grid-template-columns:1.05fr .95fr;
-gap:70px;
-align-items:center;
-padding:90px 0 110px;
+    display:grid;
+    grid-template-columns:1.05fr .95fr;
+    gap:70px;
+    align-items:center;
+    padding:90px 0 110px;
+    position:relative;
+    z-index:1;
 }
 
 .eyebrow{
-color:var(--deep);
-text-transform:uppercase;
-letter-spacing:.19em;
-font-size:11px;
-font-weight:700;
-margin-bottom:23px;
+    color:var(--deep);
+    text-transform:uppercase;
+    letter-spacing:.19em;
+    font-size:11px;
+    font-weight:700;
+    margin-bottom:23px;
 }
 
 .hero h1{
-font-family:var(--serif);
-font-size:clamp(52px,6vw,88px);
-line-height:.98;
-font-weight:500;
-letter-spacing:-.045em;
-max-width:700px;
+    font-family:var(--serif);
+    font-size:clamp(52px,6vw,88px);
+    line-height:.98;
+    font-weight:500;
+    letter-spacing:-.045em;
+    max-width:700px;
 }
 
 .hero h1 em{
-color:var(--deep);
-font-style:normal;
+    color:var(--deep);
+    font-style:normal;
 }
 
 .hero-copy{
-margin-top:29px;
-max-width:520px;
-color:var(--muted);
-font-size:17px;
-line-height:1.8;
+    margin-top:29px;
+    max-width:520px;
+    color:var(--muted);
+    font-size:17px;
+    line-height:1.8;
 }
 
 .hero-actions{
-display:flex;
-gap:13px;
-margin-top:34px;
-flex-wrap:wrap;
+    display:flex;
+    gap:13px;
+    margin-top:34px;
+    flex-wrap:wrap;
 }
 
 .btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-min-height:50px;
-padding:0 24px;
-border-radius:3px;
-font-size:13px;
-font-weight:700;
-letter-spacing:.02em;
-transition:.3s;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:50px;
+    padding:0 24px;
+    border-radius:3px;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.02em;
+    transition:.3s ease;
+    cursor:pointer;
 }
 
 .btn-primary{
-background:var(--deep);
-color:#fff;
+    background:var(--deep);
+    color:#fff;
 }
 
 .btn-primary:hover{
-transform:translateY(-3px);
-box-shadow:0 12px 25px rgba(33,68,61,.18);
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(33,68,61,.18);
+    background:var(--deep-dark);
 }
 
 .btn-secondary{
-border:1px solid var(--line);
-background:#fff;
+    border:1px solid var(--line);
+    background:#fff;
 }
 
 .btn-secondary:hover{
-background:var(--cream);
+    background:var(--cream);
+    transform:translateY(-2px);
 }
 
 .hero-note{
-margin-top:34px;
-display:flex;
-align-items:center;
-gap:12px;
-color:var(--muted);
-font-size:12px;
+    margin-top:34px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--muted);
+    font-size:12px;
 }
 
 .dot{
-width:8px;
-height:8px;
-border-radius:50%;
-background:#71927e;
+    width:8px;
+    height:8px;
+    flex:0 0 8px;
+    border-radius:50%;
+    background:#71927e;
 }
 
+/* =========================
+   HERO ART
+========================= */
+
 .hero-art{
-position:relative;
-height:570px;
+    position:relative;
+    height:570px;
 }
 
 .art-main{
-position:absolute;
-right:0;
-top:20px;
-width:76%;
-height:88%;
-background:
-linear-gradient(135deg,rgba(255,255,255,.1),rgba(0,0,0,.12)),
-radial-gradient(circle at 30% 20%,#e9eee9,#a9bcb0 55%,#6d887b);
-border-radius:180px 180px 20px 180px;
-overflow:hidden;
-box-shadow:0 30px 70px rgba(23,37,34,.13);
+    position:absolute;
+    right:0;
+    top:20px;
+    width:76%;
+    height:88%;
+    background:
+        linear-gradient(135deg,rgba(255,255,255,.1),rgba(0,0,0,.12)),
+        radial-gradient(circle at 30% 20%,#e9eee9,#a9bcb0 55%,#6d887b);
+    border-radius:180px 180px 20px 180px;
+    overflow:hidden;
+    box-shadow:0 30px 70px rgba(23,37,34,.13);
 }
 
-.art-main:before{
-content:"";
-position:absolute;
-width:240px;
-height:240px;
-border-radius:50%;
-background:rgba(255,255,255,.27);
-top:70px;
-left:40px;
+.art-main::before{
+    content:"";
+    position:absolute;
+    width:240px;
+    height:240px;
+    border-radius:50%;
+    background:rgba(255,255,255,.27);
+    top:70px;
+    left:40px;
 }
 
-.art-main:after{
-content:"SMILE";
-position:absolute;
-bottom:38px;
-right:35px;
-color:rgba(255,255,255,.72);
-font-size:12px;
-letter-spacing:.3em;
-writing-mode:vertical-rl;
+.art-main::after{
+    content:"SMILE";
+    position:absolute;
+    bottom:38px;
+    right:35px;
+    color:rgba(255,255,255,.72);
+    font-size:12px;
+    letter-spacing:.3em;
+    writing-mode:vertical-rl;
 }
 
 .art-card{
-position:absolute;
-left:0;
-bottom:55px;
-width:280px;
-padding:26px;
-background:rgba(255,255,255,.9);
-backdrop-filter:blur(12px);
-border:1px solid rgba(255,255,255,.7);
-box-shadow:0 25px 55px rgba(23,37,34,.13);
+    position:absolute;
+    left:0;
+    bottom:55px;
+    width:280px;
+    padding:26px;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.7);
+    box-shadow:0 25px 55px rgba(23,37,34,.13);
 }
 
 .art-card small{
-display:block;
-text-transform:uppercase;
-letter-spacing:.16em;
-font-size:9px;
-color:var(--muted);
-margin-bottom:12px;
+    display:block;
+    text-transform:uppercase;
+    letter-spacing:.16em;
+    font-size:9px;
+    color:var(--muted);
+    margin-bottom:12px;
 }
 
 .art-card strong{
-font-family:var(--serif);
-font-size:27px;
-font-weight:500;
-line-height:1.15;
+    font-family:var(--serif);
+    font-size:27px;
+    font-weight:500;
+    line-height:1.15;
 }
 
 .art-card p{
-color:var(--muted);
-font-size:12px;
-margin-top:12px;
+    color:var(--muted);
+    font-size:12px;
+    margin-top:12px;
 }
 
+/* =========================
+   INTRO
+========================= */
+
 .intro{
-background:var(--deep);
-color:#fff;
-padding:105px 0;
+    background:var(--deep);
+    color:#fff;
+    padding:105px 0;
 }
 
 .intro-grid{
-display:grid;
-grid-template-columns:.7fr 1.3fr;
-gap:80px;
-align-items:start;
+    display:grid;
+    grid-template-columns:.7fr 1.3fr;
+    gap:80px;
+    align-items:start;
 }
 
-.intro .eyebrow{color:#b8c8bd}
+.intro .eyebrow{
+    color:#b8c8bd;
+}
 
 .intro h2{
-font-family:var(--serif);
-font-size:clamp(38px,4.5vw,64px);
-line-height:1.08;
-font-weight:500;
-max-width:800px;
+    font-family:var(--serif);
+    font-size:clamp(38px,4.5vw,64px);
+    line-height:1.08;
+    font-weight:500;
+    max-width:800px;
 }
 
 .intro p{
-margin-top:25px;
-color:rgba(255,255,255,.7);
-max-width:700px;
-font-size:16px;
-line-height:1.85;
+    margin-top:25px;
+    color:rgba(255,255,255,.7);
+    max-width:700px;
+    font-size:16px;
+    line-height:1.85;
 }
 
+/* =========================
+   SERVICES
+========================= */
+
 .services{
-padding:120px 0;
+    padding:120px 0;
 }
 
 .section-head{
-display:flex;
-justify-content:space-between;
-align-items:end;
-gap:40px;
-margin-bottom:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:40px;
+    margin-bottom:60px;
 }
 
 .section-head h2{
-font-family:var(--serif);
-font-size:clamp(40px,4.8vw,67px);
-line-height:1;
-font-weight:500;
-letter-spacing:-.04em;
+    font-family:var(--serif);
+    font-size:clamp(40px,4.8vw,67px);
+    line-height:1;
+    font-weight:500;
+    letter-spacing:-.04em;
 }
 
 .section-head p{
-color:var(--muted);
-max-width:390px;
-font-size:14px;
+    color:var(--muted);
+    max-width:390px;
+    font-size:14px;
 }
 
 .service-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-border-top:1px solid var(--line);
-border-left:1px solid var(--line);
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    border-top:1px solid var(--line);
+    border-left:1px solid var(--line);
 }
 
 .service{
-min-height:240px;
-padding:31px;
-border-right:1px solid var(--line);
-border-bottom:1px solid var(--line);
-transition:.35s;
-position:relative;
-overflow:hidden;
+    min-height:240px;
+    padding:31px;
+    border-right:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    transition:.35s ease;
+    position:relative;
+    overflow:hidden;
 }
 
-.service:before{
-content:"";
-position:absolute;
-width:100px;
-height:100px;
-border-radius:50%;
-background:#e2eae4;
-right:-40px;
-bottom:-40px;
-transition:.4s;
+.service::before{
+    content:"";
+    position:absolute;
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:#e2eae4;
+    right:-40px;
+    bottom:-40px;
+    transition:.4s ease;
 }
 
 .service:hover{
-background:#fff;
-transform:translateY(-5px);
+    background:#fff;
+    transform:translateY(-5px);
 }
 
-.service:hover:before{
-width:170px;
-height:170px;
+.service:hover::before{
+    width:170px;
+    height:170px;
 }
 
 .service-number{
-font-size:11px;
-color:var(--muted);
-letter-spacing:.12em;
+    font-size:11px;
+    color:var(--muted);
+    letter-spacing:.12em;
 }
 
 .service h3{
-font-family:var(--serif);
-font-size:27px;
-font-weight:500;
-margin-top:42px;
-position:relative;
+    font-family:var(--serif);
+    font-size:27px;
+    font-weight:500;
+    margin-top:42px;
+    position:relative;
 }
 
 .service p{
-color:var(--muted);
-font-size:13px;
-margin-top:10px;
-max-width:280px;
-position:relative;
+    color:var(--muted);
+    font-size:13px;
+    margin-top:10px;
+    max-width:280px;
+    position:relative;
 }
 
+/* =========================
+   DOCTOR
+========================= */
+
 .doctor{
-background:var(--cream);
-padding:120px 0;
+    background:var(--cream);
+    padding:120px 0;
 }
 
 .doctor-grid{
-display:grid;
-grid-template-columns:.85fr 1.15fr;
-gap:100px;
-align-items:center;
+    display:grid;
+    grid-template-columns:.85fr 1.15fr;
+    gap:100px;
+    align-items:center;
 }
 
 .doctor-photo{
-height:590px;
-position:relative;
-background:
-radial-gradient(circle at 65% 30%,#edf0eb,#c4d0c6 45%,#82978a);
-border-radius:5px 160px 5px 5px;
-overflow:hidden;
+    height:590px;
+    position:relative;
+    background:
+        radial-gradient(circle at 65% 30%,#edf0eb,#c4d0c6 45%,#82978a);
+    border-radius:5px 160px 5px 5px;
+    overflow:hidden;
 }
 
-.doctor-photo:before{
-content:"";
-position:absolute;
-width:220px;
-height:300px;
-left:50%;
-top:25%;
-transform:translateX(-50%);
-border-radius:110px 110px 35px 35px;
-background:rgba(255,255,255,.26);
+.doctor-photo::before{
+    content:"";
+    position:absolute;
+    width:220px;
+    height:300px;
+    left:50%;
+    top:25%;
+    transform:translateX(-50%);
+    border-radius:110px 110px 35px 35px;
+    background:rgba(255,255,255,.26);
 }
 
-.doctor-photo:after{
-content:"DR. GEZI MEBRATU";
-position:absolute;
-bottom:25px;
-left:25px;
-color:#fff;
-font-size:10px;
-letter-spacing:.18em;
+.doctor-photo::after{
+    content:"DR. GEZI MEBRATU";
+    position:absolute;
+    bottom:25px;
+    left:25px;
+    color:#fff;
+    font-size:10px;
+    letter-spacing:.18em;
 }
 
 .doctor h2{
-font-family:var(--serif);
-font-size:clamp(43px,5vw,70px);
-line-height:1.02;
-font-weight:500;
-letter-spacing:-.04em;
+    font-family:var(--serif);
+    font-size:clamp(43px,5vw,70px);
+    line-height:1.02;
+    font-weight:500;
+    letter-spacing:-.04em;
 }
 
 .doctor h2 span{
-color:var(--deep);
+    color:var(--deep);
 }
 
 .doctor-copy{
-margin-top:27px;
-color:var(--muted);
-font-size:15px;
-line-height:1.9;
-max-width:610px;
+    margin-top:27px;
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.9;
+    max-width:610px;
 }
 
 .credentials{
-display:flex;
-flex-wrap:wrap;
-gap:10px;
-margin-top:28px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:28px;
 }
 
 .credential{
-border:1px solid var(--line);
-padding:10px 13px;
-font-size:11px;
-background:rgba(255,255,255,.5);
+    border:1px solid var(--line);
+    padding:10px 13px;
+    font-size:11px;
+    background:rgba(255,255,255,.5);
 }
 
+/* =========================
+   TESTIMONIALS
+========================= */
+
 .testimonials{
-padding:120px 0;
+    padding:120px 0;
 }
 
 .testimonial-wrap{
-display:grid;
-grid-template-columns:.7fr 1.3fr;
-gap:70px;
-align-items:center;
+    display:grid;
+    grid-template-columns:.7fr 1.3fr;
+    gap:70px;
+    align-items:center;
 }
 
 .big-quote{
-font-family:var(--serif);
-font-size:90px;
-line-height:.5;
-color:var(--sage);
+    font-family:var(--serif);
+    font-size:90px;
+    line-height:.5;
+    color:var(--sage);
 }
 
 .testimonial h2{
-font-family:var(--serif);
-font-size:clamp(38px,4.3vw,60px);
-line-height:1.08;
-font-weight:500;
+    font-family:var(--serif);
+    font-size:clamp(38px,4.3vw,60px);
+    line-height:1.08;
+    font-weight:500;
 }
 
 .testimonial blockquote{
-margin-top:35px;
-font-size:19px;
-line-height:1.7;
-max-width:750px;
+    margin-top:35px;
+    font-size:19px;
+    line-height:1.7;
+    max-width:750px;
 }
 
 .testimonial cite{
-display:block;
-margin-top:20px;
-color:var(--muted);
-font-size:12px;
-font-style:normal;
-text-transform:uppercase;
-letter-spacing:.14em;
+    display:block;
+    margin-top:20px;
+    color:var(--muted);
+    font-size:12px;
+    font-style:normal;
+    text-transform:uppercase;
+    letter-spacing:.14em;
 }
 
+/* =========================
+   INFO
+========================= */
+
 .info{
-border-top:1px solid var(--line);
-border-bottom:1px solid var(--line);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
 }
 
 .info-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
 }
 
 .info-item{
-padding:48px 35px;
-border-right:1px solid var(--line);
+    padding:48px 35px;
+    border-right:1px solid var(--line);
 }
 
-.info-item:first-child{padding-left:0}
-.info-item:last-child{border-right:0}
-
-.info-item small{
-text-transform:uppercase;
-letter-spacing:.15em;
-font-size:10px;
-color:var(--muted);
-}
-
-.info-item h3{
-font-family:var(--serif);
-font-size:28px;
-font-weight:500;
-margin-top:13px;
-}
-
-.info-item p{
-color:var(--muted);
-font-size:13px;
-margin-top:8px;
-}
-
-.info-item a{
-color:var(--deep);
-font-weight:700;
-}
-
-.cta{
-padding:120px 0;
-background:#dfe7e0;
-position:relative;
-overflow:hidden;
-}
-
-.cta:after{
-content:"";
-position:absolute;
-width:450px;
-height:450px;
-border-radius:50%;
-border:1px solid rgba(33,68,61,.13);
-right:-150px;
-top:-100px;
-}
-
-.cta-inner{
-position:relative;
-z-index:1;
-display:flex;
-justify-content:space-between;
-align-items:end;
-gap:50px;
-}
-
-.cta h2{
-font-family:var(--serif);
-font-size:clamp(44px,5.5vw,75px);
-line-height:1;
-max-width:730px;
-font-weight:500;
-letter-spacing:-.04em;
-}
-
-.cta p{
-margin-top:20px;
-color:#52635e;
-max-width:550px;
-}
-
-.cta-actions{
-display:flex;
-flex-direction:column;
-gap:10px;
-min-width:210px;
-}
-
-footer{
-background:var(--ink);
-color:#fff;
-padding:75px 0 30px;
-}
-
-.footer-grid{
-display:grid;
-grid-template-columns:1.5fr 1fr 1fr;
-gap:60px;
-}
-
-.footer-logo{
-font-family:var(--serif);
-font-size:32px;
-}
-
-.footer-desc{
-color:rgba(255,255,255,.55);
-max-width:380px;
-margin-top:17px;
-font-size:13px;
-line-height:1.8;
-}
-
-footer h4{
-font-size:11px;
-letter-spacing:.16em;
-text-transform:uppercase;
-color:#b8c8bd;
-margin-bottom:20px;
-}
-
-.footer-links{
-display:flex;
-flex-direction:column;
-gap:10px;
-font-size:13px;
-}
-
-.footer-links a{
-color:rgba(255,255,255,.7);
-}
-
-.footer-bottom{
-margin-top:60px;
-padding-top:22px;
-border-top:1px solid rgba(255,255,255,.12);
-color:rgba(255,255,255,.4);
-font-size:11px;
-display:flex;
-justify-content:space-between;
-gap:20px;
-}
-
-.mobile-actions{
-display:none;
-}
-
-.reveal{
-opacity:0;
-transform:translateY(25px);
-transition:opacity .8s ease,transform .8s ease;
-}
-
-.reveal.visible{
-opacity:1;
-transform:none;
-}
-
-@media(max-width:900px){
-
-.container{
-width:min(100% - 34px,650px);
-}
-
-.topbar-right{
-display:none;
-}
-
-.nav{
-height:72px;
-}
-
-.nav-links{
-position:fixed;
-top:72px;
-left:0;
-right:0;
-background:var(--paper);
-border-bottom:1px solid var(--line);
-padding:25px;
-display:none;
-flex-direction:column;
-align-items:flex-start;
-gap:22px;
-}
-
-.nav-links.open{
-display:flex;
-}
-
-.nav-cta{
-display:none;
-}
-
-.menu{
-display:block;
-}
-
-.hero-grid{
-grid-template-columns:1fr;
-gap:35px;
-padding:65px 0 80px;
-}
-
-.hero h1{
-font-size:55px;
-}
-
-.hero-art{
-height:440px;
-}
-
-.art-main{
-width:78%;
-height:88%;
-}
-
-.art-card{
-width:245px;
-bottom:30px;
-}
-
-.intro-grid,
-.doctor-grid,
-.testimonial-wrap{
-grid-template-columns:1fr;
-gap:35px;
-}
-
-.intro,
-.services,
-.doctor,
-.testimonials,
-.cta{
-padding:80px 0;
-}
-
-.service-grid{
-grid-template-columns:1fr 1fr;
-}
-
-.doctor-photo{
-height:470px;
-}
-
-.info-grid{
-grid-template-columns:1fr;
-}
-
-.info-item,
 .info-item:first-child{
-padding:30px 0;
-border-right:0;
-border-bottom:1px solid var(--line);
+    padding-left:0;
 }
 
 .info-item:last-child{
-border-bottom:0;
+    border-right:0;
+}
+
+.info-item small{
+    text-transform:uppercase;
+    letter-spacing:.15em;
+    font-size:10px;
+    color:var(--muted);
+}
+
+.info-item h3{
+    font-family:var(--serif);
+    font-size:28px;
+    font-weight:500;
+    margin-top:13px;
+}
+
+.info-item p{
+    color:var(--muted);
+    font-size:13px;
+    margin-top:8px;
+}
+
+.info-item a{
+    color:var(--deep);
+    font-weight:700;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta{
+    padding:120px 0;
+    background:#dfe7e0;
+    position:relative;
+    overflow:hidden;
+}
+
+.cta::after{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    border:1px solid rgba(33,68,61,.13);
+    right:-150px;
+    top:-100px;
+    pointer-events:none;
 }
 
 .cta-inner{
-flex-direction:column;
-align-items:flex-start;
+    position:relative;
+    z-index:1;
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:50px;
+}
+
+.cta h2{
+    font-family:var(--serif);
+    font-size:clamp(44px,5.5vw,75px);
+    line-height:1;
+    max-width:730px;
+    font-weight:500;
+    letter-spacing:-.04em;
+}
+
+.cta p{
+    margin-top:20px;
+    color:#52635e;
+    max-width:550px;
+}
+
+.cta-actions{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    min-width:210px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:var(--ink);
+    color:#fff;
+    padding:75px 0 30px;
 }
 
 .footer-grid{
-grid-template-columns:1fr 1fr;
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:60px;
 }
 
-.footer-grid>div:first-child{
-grid-column:1/-1;
+.footer-logo{
+    font-family:var(--serif);
+    font-size:32px;
 }
 
-.mobile-actions{
-display:flex;
-position:fixed;
-z-index:100;
-bottom:0;
-left:0;
-right:0;
-background:#fff;
-border-top:1px solid var(--line);
-box-shadow:0 -10px 30px rgba(0,0,0,.08);
+.footer-desc{
+    color:rgba(255,255,255,.55);
+    max-width:380px;
+    margin-top:17px;
+    font-size:13px;
+    line-height:1.8;
 }
 
-.mobile-actions a{
-flex:1;
-text-align:center;
-padding:15px 7px;
-font-size:11px;
-font-weight:700;
+footer h4{
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:#b8c8bd;
+    margin-bottom:20px;
 }
 
-.mobile-actions a:first-child{
-background:var(--deep);
-color:#fff;
+.footer-links{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    font-size:13px;
 }
 
-body{
-padding-bottom:54px;
-}
-}
-
-@media(max-width:560px){
-
-.container{
-width:calc(100% - 30px);
+.footer-links a{
+    color:rgba(255,255,255,.7);
+    transition:.25s ease;
 }
 
-.topbar{
-font-size:11px;
-}
-
-.hero h1{
-font-size:48px;
-}
-
-.hero-copy{
-font-size:15px;
-}
-
-.hero-art{
-height:370px;
-}
-
-.art-card{
-width:210px;
-padding:20px;
-}
-
-.art-card strong{
-font-size:22px;
-}
-
-.section-head{
-display:block;
-margin-bottom:40px;
-}
-
-.section-head p{
-margin-top:20px;
-}
-
-.service-grid{
-grid-template-columns:1fr;
-}
-
-.service{
-min-height:200px;
-}
-
-.doctor-photo{
-height:390px;
-border-radius:5px 100px 5px 5px;
-}
-
-.doctor h2{
-font-size:45px;
-}
-
-.testimonial blockquote{
-font-size:17px;
-}
-
-.footer-grid{
-grid-template-columns:1fr;
-gap:35px;
-}
-
-.footer-grid>div:first-child{
-grid-column:auto;
+.footer-links a:hover{
+    color:#fff;
 }
 
 .footer-bottom{
-flex-direction:column;
+    margin-top:60px;
+    padding-top:22px;
+    border-top:1px solid rgba(255,255,255,.12);
+    color:rgba(255,255,255,.4);
+    font-size:11px;
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
 }
+
+/* =========================
+   MOBILE ACTIONS
+========================= */
+
+.mobile-actions{
+    display:none;
 }
+
+.mobile-actions a{
+    flex:1;
+    text-align:center;
+    padding:16px 7px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.04em;
+}
+
+.mobile-actions a:first-child{
+    background:var(--deep);
+    color:#fff;
+}
+
+/* =========================
+   REVEAL ANIMATION
+========================= */
+
+.reveal{
+    opacity:0;
+    transform:translateY(25px);
+    transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.visible{
+    opacity:1;
+    transform:none;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:900px){
+
+    .container{
+        width:min(100% - 34px,650px);
+    }
+
+    .topbar-right{
+        display:none;
+    }
+
+    .nav{
+        height:72px;
+    }
+
+    .nav-links{
+        position:fixed;
+        top:72px;
+        left:0;
+        right:0;
+        background:var(--paper);
+        border-bottom:1px solid var(--line);
+        padding:25px;
+        display:none;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:22px;
+        box-shadow:0 15px 35px rgba(23,37,34,.08);
+    }
+
+    .nav-links.open{
+        display:flex;
+    }
+
+    .nav-cta{
+        display:none;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .hero-grid{
+        grid-template-columns:1fr;
+        gap:35px;
+        padding:65px 0 80px;
+    }
+
+    .hero h1{
+        font-size:55px;
+    }
+
+    .hero-art{
+        height:440px;
+    }
+
+    .art-main{
+        width:78%;
+        height:88%;
+    }
+
+    .art-card{
+        width:245px;
+        bottom:30px;
+    }
+
+    .intro-grid,
+    .doctor-grid,
+    .testimonial-wrap{
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .intro,
+    .services,
+    .doctor,
+    .testimonials,
+    .cta{
+        padding:80px 0;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .doctor-photo{
+        height:470px;
+    }
+
+    .info-grid{
+        grid-template-columns:1fr;
+    }
+
+    .info-item,
+    .info-item:first-child{
+        padding:30px 0;
+        border-right:0;
+        border-bottom:1px solid var(--line);
+    }
+
+    .info-item:last-child{
+        border-bottom:0;
+    }
+
+    .cta-inner{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid > div:first-child{
+        grid-column:1/-1;
+    }
+
+    .mobile-actions{
+        display:flex;
+        position:fixed;
+        z-index:100;
+        bottom:0;
+        left:0;
+        right:0;
+        background:#fff;
+        border-top:1px solid var(--line);
+        box-shadow:0 -10px 30px rgba(0,0,0,.08);
+    }
+
+    body{
+        padding-bottom:54px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:560px){
+
+    .container{
+        width:calc(100% - 30px);
+    }
+
+    .topbar{
+        font-size:11px;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .hero-copy{
+        font-size:15px;
+    }
+
+    .hero-actions{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .hero-actions .btn{
+        width:100%;
+    }
+
+    .hero-art{
+        height:370px;
+    }
+
+    .art-card{
+        width:210px;
+        padding:20px;
+    }
+
+    .art-card strong{
+        font-size:22px;
+    }
+
+    .section-head{
+        display:block;
+        margin-bottom:40px;
+    }
+
+    .section-head p{
+        margin-top:20px;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr;
+    }
+
+    .service{
+        min-height:200px;
+    }
+
+    .doctor-photo{
+        height:390px;
+        border-radius:5px 100px 5px 5px;
+    }
+
+    .doctor h2{
+        font-size:45px;
+    }
+
+    .testimonial blockquote{
+        font-size:17px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .footer-grid > div:first-child{
+        grid-column:auto;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+    }
+
+    .cta-actions{
+        width:100%;
+    }
+
+    .cta-actions .btn{
+        width:100%;
+    }
+}
+
 </style>
 </head>
 
 <body>
 
+<!-- TOP BAR -->
+
 <div class="topbar">
-<div class="topbar-inner">
-<a href="tel:+14697691050">Call the office · (469) 769-1050</a>
-<div class="topbar-right">
-<span>Mon–Thu 8:00 AM–4:00 PM</span>
-<span>Fri 8:00 AM–12:00 PM</span>
+    <div class="topbar-inner">
+
+        <a href="tel:+14697691050">
+            Call the office · (469) 769-1050
+        </a>
+
+        <div class="topbar-right">
+            <span>Mon–Thu 8:00 AM–4:00 PM</span>
+            <span>Fri 8:00 AM–12:00 PM</span>
+        </div>
+
+    </div>
 </div>
-</div>
-</div>
+
+
+<!-- HEADER -->
 
 <header>
-<div class="container nav">
 
-<a href="#" class="logo">
-<div class="logo-mark">R</div>
-<div class="logo-text">
-<strong>Rockwall Dental Care</strong>
-<span>Family & Cosmetic Dentistry</span>
-</div>
-</a>
+    <div class="container nav">
 
-<button class="menu" aria-label="Open navigation" onclick="toggleMenu()">☰</button>
+        <a href="#" class="logo">
 
-<nav class="nav-links" id="navLinks">
-<a href="#care">Services</a>
-<a href="#doctor">Dr. Mebratu</a>
-<a href="#experience">Our Approach</a>
-<a href="#reviews">Patient Stories</a>
-<a href="#contact">Contact</a>
-<a href="tel:+14697691050" class="nav-cta">Call (469) 769-1050</a>
-</nav>
+            <div class="logo-mark">
+                R
+            </div>
 
-</div>
+            <div class="logo-text">
+                <strong>Rockwall Dental Care</strong>
+                <span>Family & Cosmetic Dentistry</span>
+            </div>
+
+        </a>
+
+
+        <button
+            class="menu"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            onclick="toggleMenu()"
+        >
+            ☰
+        </button>
+
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="#care">
+                Services
+            </a>
+
+            <a href="#doctor">
+                Dr. Mebratu
+            </a>
+
+            <a href="#experience">
+                Our Approach
+            </a>
+
+            <a href="#reviews">
+                Patient Stories
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+            <a
+                href="https://www.therockwalldentalcare.com/appointment-request/"
+                class="nav-cta"
+                target="_blank"
+                rel="noopener"
+            >
+                Call / Appointment
+            </a>
+
+        </nav>
+
+    </div>
+
 </header>
+
 
 <main>
 
+
+<!-- HERO -->
+
 <section class="hero">
-<div class="container hero-grid">
 
-<div class="reveal">
+    <div class="container hero-grid">
 
-<div class="eyebrow">
-Rockwall, Texas · Family & Cosmetic Dentistry
-</div>
 
-<h1>
-Dentistry that feels
-<em>personal.</em>
-</h1>
+        <div class="reveal">
 
-<p class="hero-copy">
-Thoughtful dental care for healthier teeth, confident smiles,
-and patients who want to feel genuinely cared for every step
-of the way.
-</p>
+            <div class="eyebrow">
+                Rockwall, Texas · Family & Cosmetic Dentistry
+            </div>
 
-<div class="hero-actions">
 
-<a class="btn btn-primary"
-href="https://www.therockwalldentalcare.com/appointment-request/"
-target="_blank">
-Request an Appointment
-</a>
+            <h1>
+                Dentistry that feels
+                <em>personal.</em>
+            </h1>
 
-<a class="btn btn-secondary"
-href="tel:+14697691050">
-Call the Office
-</a>
 
-</div>
+            <p class="hero-copy">
+                Thoughtful dental care for healthier teeth, confident smiles,
+                and patients who want to feel genuinely cared for every step
+                of the way.
+            </p>
 
-<div class="hero-note">
-<span class="dot"></span>
-Serving Rockwall patients with compassionate quality care
-</div>
 
-</div>
+            <div class="hero-actions">
 
-<div class="hero-art reveal">
+                <a
+                    class="btn btn-primary"
+                    href="https://www.therockwalldentalcare.com/appointment-request/"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Request an Appointment
+                </a>
 
-<div class="art-main"></div>
+                <a
+                    class="btn btn-secondary"
+                    href="tel:+14697691050"
+                >
+                    Call the Office
+                </a>
 
-<div class="art-card">
-<small>The practice</small>
-<strong>
-Modern care.<br>
-Human attention.
-</strong>
-<p>
-General, restorative and cosmetic dentistry for the whole family.
-</p>
-</div>
+            </div>
 
-</div>
 
-</div>
+            <div class="hero-note">
+
+                <span class="dot"></span>
+
+                Serving Rockwall patients with compassionate quality care
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-art reveal">
+
+            <div class="art-main"></div>
+
+            <div class="art-card">
+
+                <small>
+                    The practice
+                </small>
+
+                <strong>
+                    Modern care.<br>
+                    Human attention.
+                </strong>
+
+                <p>
+                    General, restorative and cosmetic dentistry
+                    for the whole family.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
 </section>
+
+
+<!-- INTRO -->
 
 <section class="intro" id="experience">
 
-<div class="container intro-grid">
+    <div class="container intro-grid">
 
-<div>
-<div class="eyebrow">
-A different kind of dental visit
-</div>
-</div>
+        <div>
 
-<div class="reveal">
+            <div class="eyebrow">
+                A different kind of dental visit
+            </div>
 
-<h2>
-Your oral health deserves more than a quick appointment.
-</h2>
+        </div>
 
-<p>
-Rockwall Dental Care focuses on personalized treatment planning,
-prevention, education and long-term dental health. The practice
-combines modern dental techniques with a relaxed, compassionate
-approach designed around the individual patient.
-</p>
 
-</div>
+        <div class="reveal">
 
-</div>
+            <h2>
+                Your oral health deserves more than a quick appointment.
+            </h2>
+
+            <p>
+                Rockwall Dental Care focuses on personalized treatment planning,
+                prevention, education and long-term dental health. The practice
+                combines modern dental techniques with a relaxed, compassionate
+                approach designed around the individual patient.
+            </p>
+
+        </div>
+
+    </div>
 
 </section>
+
+
+<!-- SERVICES -->
 
 <section class="services" id="care">
 
-<div class="container">
+    <div class="container">
 
-<div class="section-head reveal">
+        <div class="section-head reveal">
 
-<div>
+            <div>
 
-<div class="eyebrow">What we do</div>
+                <div class="eyebrow">
+                    What we do
+                </div>
 
-<h2>
-Care for every<br>
-stage of your smile.
-</h2>
+                <h2>
+                    Care for every<br>
+                    stage of your smile.
+                </h2>
 
-</div>
+            </div>
 
-<p>
-From preventive visits to restorative and cosmetic treatments,
-our practice offers comprehensive dental care under one roof.
-</p>
+            <p>
+                From preventive visits to restorative and cosmetic treatments,
+                our practice offers comprehensive dental care under one roof.
+            </p>
 
-</div>
+        </div>
 
-<div class="service-grid">
 
-<article class="service reveal">
-<span class="service-number">01 / PREVENTION</span>
-<h3>Cleanings & Exams</h3>
-<p>
-Routine examinations, professional cleanings, X-rays and preventive care.
-</p>
-</article>
+        <div class="service-grid">
 
-<article class="service reveal">
-<span class="service-number">02 / RESTORATIVE</span>
-<h3>Restorations</h3>
-<p>
-Crowns, fillings, bridges, dentures and other treatments to restore function.
-</p>
-</article>
 
-<article class="service reveal">
-<span class="service-number">03 / COSMETIC</span>
-<h3>Cosmetic Dentistry</h3>
-<p>
-Whitening, veneers, bonding and other options designed to enhance your smile.
-</p>
-</article>
+            <article class="service reveal">
 
-<article class="service reveal">
-<span class="service-number">04 / REPLACEMENT</span>
-<h3>Dental Implants</h3>
-<p>
-A comprehensive option for patients looking to replace missing teeth.
-</p>
-</article>
+                <span class="service-number">
+                    01 / PREVENTION
+                </span>
 
-<article class="service reveal">
-<span class="service-number">05 / ENDODONTICS</span>
-<h3>Root Canal Therapy</h3>
-<p>
-Care for damaged or infected teeth with treatment focused on preserving your smile.
-</p>
-</article>
+                <h3>
+                    Cleanings & Exams
+                </h3>
 
-<article class="service reveal">
-<span class="service-number">06 / EMERGENCY</span>
-<h3>Dental Emergencies</h3>
-<p>
-When unexpected dental problems happen, contact the office to discuss your needs.
-</p>
-</article>
+                <p>
+                    Routine examinations, professional cleanings,
+                    X-rays and preventive care.
+                </p>
 
-</div>
+            </article>
 
-<div style="margin-top:28px">
-<a class="btn btn-secondary"
-href="https://www.therockwalldentalcare.com/procedures/"
-target="_blank">
-Explore All Procedures →
-</a>
-</div>
 
-</div>
+            <article class="service reveal">
+
+                <span class="service-number">
+                    02 / RESTORATIVE
+                </span>
+
+                <h3>
+                    Restorations
+                </h3>
+
+                <p>
+                    Crowns, fillings, bridges, dentures and other
+                    treatments to restore function.
+                </p>
+
+            </article>
+
+
+            <article class="service reveal">
+
+                <span class="service-number">
+                    03 / COSMETIC
+                </span>
+
+                <h3>
+                    Cosmetic Dentistry
+                </h3>
+
+                <p>
+                    Whitening, veneers, bonding and other options
+                    designed to enhance your smile.
+                </p>
+
+            </article>
+
+
+            <article class="service reveal">
+
+                <span class="service-number">
+                    04 / REPLACEMENT
+                </span>
+
+                <h3>
+                    Dental Implants
+                </h3>
+
+                <p>
+                    A comprehensive option for patients looking
+                    to replace missing teeth.
+                </p>
+
+            </article>
+
+
+            <article class="service reveal">
+
+                <span class="service-number">
+                    05 / ENDODONTICS
+                </span>
+
+                <h3>
+                    Root Canal Therapy
+                </h3>
+
+                <p>
+                    Care for damaged or infected teeth with treatment
+                    focused on preserving your smile.
+                </p>
+
+            </article>
+
+
+            <article class="service reveal">
+
+                <span class="service-number">
+                    06 / EMERGENCY
+                </span>
+
+                <h3>
+                    Dental Emergencies
+                </h3>
+
+                <p>
+                    When unexpected dental problems happen, contact
+                    the office to discuss your needs.
+                </p>
+
+            </article>
+
+
+        </div>
+
+
+        <div style="margin-top:28px">
+
+            <a
+                class="btn btn-secondary"
+                href="https://www.therockwalldentalcare.com/procedures/"
+                target="_blank"
+                rel="noopener"
+            >
+                Explore All Procedures →
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
+
+
+<!-- DOCTOR -->
 
 <section class="doctor" id="doctor">
 
-<div class="container doctor-grid">
+    <div class="container doctor-grid">
 
-<div class="doctor-photo reveal"></div>
 
-<div class="reveal">
+        <div class="doctor-photo reveal"></div>
 
-<div class="eyebrow">Meet your dentist</div>
 
-<h2>
-Dr. Gezi<br>
-<span>Mebratu.</span>
-</h2>
+        <div class="reveal">
 
-<p class="doctor-copy">
-Dr. Gezi Mebratu has provided quality dentistry in the Rockwall
-community for many years. He focuses on making patients feel
-comfortable and informed while providing a broad range of
-general, restorative, cosmetic and orthodontic services.
-</p>
+            <div class="eyebrow">
+                Meet your dentist
+            </div>
 
-<p class="doctor-copy">
-Dr. Gezi received his Doctor of Dental Surgery degree from the
-University of Missouri–Kansas City School of Dentistry. He is
-a member of the American Dental Association, Texas Dental
-Association and Dallas County Dental Society.
-</p>
+            <h2>
+                Dr. Gezi<br>
+                <span>Mebratu.</span>
+            </h2>
 
-<div class="credentials">
-<span class="credential">DDS</span>
-<span class="credential">American Dental Association</span>
-<span class="credential">Texas Dental Association</span>
-<span class="credential">Dallas County Dental Society</span>
-</div>
+            <p class="doctor-copy">
+                Dr. Gezi Mebratu has provided quality dentistry in the Rockwall
+                community for many years. He focuses on making patients feel
+                comfortable and informed while providing a broad range of
+                general, restorative, cosmetic and orthodontic services.
+            </p>
 
-<div style="margin-top:30px">
+            <p class="doctor-copy">
+                Dr. Gezi received his Doctor of Dental Surgery degree from the
+                University of Missouri–Kansas City School of Dentistry. He is
+                a member of the American Dental Association, Texas Dental
+                Association and Dallas County Dental Society.
+            </p>
 
-<a class="btn btn-primary"
-href="https://www.therockwalldentalcare.com/our-practice/meet-the-doctor/"
-target="_blank">
-Meet Dr. Mebratu →
-</a>
 
-</div>
+            <div class="credentials">
 
-</div>
+                <span class="credential">
+                    DDS
+                </span>
 
-</div>
+                <span class="credential">
+                    American Dental Association
+                </span>
+
+                <span class="credential">
+                    Texas Dental Association
+                </span>
+
+                <span class="credential">
+                    Dallas County Dental Society
+                </span>
+
+            </div>
+
+
+            <div style="margin-top:30px">
+
+                <a
+                    class="btn btn-primary"
+                    href="https://www.therockwalldentalcare.com/our-practice/meet-the-doctor/"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Meet Dr. Mebratu →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
+
+
+<!-- TESTIMONIALS -->
 
 <section class="testimonials" id="reviews">
 
-<div class="container testimonial-wrap">
+    <div class="container testimonial-wrap">
 
-<div class="reveal">
 
-<div class="big-quote">“</div>
+        <div class="reveal">
 
-<div class="eyebrow" style="margin-top:30px">
-From our patients
-</div>
+            <div class="big-quote">
+                “
+            </div>
 
-</div>
+            <div
+                class="eyebrow"
+                style="margin-top:30px"
+            >
+                From our patients
+            </div>
 
-<div class="testimonial reveal">
+        </div>
 
-<h2>
-A comfortable experience can change the way you feel about dentistry.
-</h2>
 
-<blockquote>
-“Everyone in the office was super nice and helpful. The dentist
-was thorough and gentle. He did an awesome job and my teeth look
-and feel amazing after my visit.”
-</blockquote>
+        <div class="testimonial reveal">
 
-<cite>— Brandi D.</cite>
+            <h2>
+                A comfortable experience can change the way you feel about dentistry.
+            </h2>
 
-</div>
+            <blockquote>
+                “Everyone in the office was super nice and helpful. The dentist
+                was thorough and gentle. He did an awesome job and my teeth look
+                and feel amazing after my visit.”
+            </blockquote>
 
-</div>
+            <cite>
+                — Brandi D.
+            </cite>
+
+        </div>
+
+    </div>
+
 </section>
+
+
+<!-- INFO -->
 
 <section class="info">
 
-<div class="container info-grid">
-
-<div class="info-item reveal">
-
-<small>Visit us</small>
-
-<h3>
-2918 Ridge Road
-</h3>
-
-<p>
-Rockwall, Texas 75032
-</p>
-
-<a href="https://maps.app.goo.gl/y71iUdbqg4Xdj4j78"
-target="_blank">
-Get Directions →
-</a>
-
-</div>
-
-<div class="info-item reveal">
-
-<small>Call us</small>
-
-<h3>
-(469) 769-1050
-</h3>
-
-<p>
-We're happy to answer questions and help with appointments.
-</p>
-
-<a href="tel:+14697691050">
-Call the office →
-</a>
-
-</div>
-
-<div class="info-item reveal">
-
-<small>Office hours</small>
-
-<h3>
-Mon–Thu
-</h3>
-
-<p>
-8:00 AM – 4:00 PM
-</p>
-
-<p>
-Friday · 8:00 AM – 12:00 PM
-</p>
-
-</div>
-
-</div>
-<Type out just the code
+    <div class="container info-grid">
 
 
-<small>Office hours</small>
+        <div class="info-item reveal">
+
+            <small>
+                Visit us
+            </small>
+
+            <h3>
+                2918 Ridge Road
+            </h3>
+
+            <p>
+                Rockwall, Texas 75032
+            </p>
+
+            <a
+                href="https://maps.app.goo.gl/y71iUdbqg4Xdj4j78"
+                target="_blank"
+                rel="noopener"
+            >
+                Get Directions →
+            </a>
+
+        </div>
 
 
-<h3>
-Mon–Thu
-</h3>
+        <div class="info-item reveal">
+
+            <small>
+                Call us
+            </small>
+
+            <h3>
+                (469) 769-1050
+            </h3>
+
+            <p>
+                We're happy to answer questions and help with appointments.
+            </p>
+
+            <a href="tel:+14697691050">
+                Call the office →
+            </a>
+
+        </div>
 
 
-<p>
-8:00 AM – 4:00 PM
-</p>
+        <div class="info-item reveal">
 
+            <small>
+                Office hours
+            </small>
 
-<p>
-Friday · 8:00 AM – 12:00 PM
-</p>
+            <h3>
+                Mon–Thu
+            </h3>
 
+            <p>
+                8:00 AM – 4:00 PM
+            </p>
 
-</div>
+            <p>
+                Friday · 8:00 AM – 12:00 PM
+            </p>
 
+        </div>
 
-</div>
+    </div>
+
 </section>
 
+
+<!-- CTA -->
 
 <section class="cta" id="contact">
 
+    <div class="container cta-inner">
 
-<div class="container cta-inner">
+        <div class="reveal">
 
+            <div class="eyebrow">
+                Ready when you are
+            </div>
 
-<div class="reveal">
+            <h2>
+                Give your smile the attention it deserves.
+            </h2>
 
+            <p>
+                Whether you're due for a cleaning, considering cosmetic treatment,
+                or have a dental concern, reach out to Rockwall Dental Care.
+            </p>
 
-<div class="eyebrow">Ready when you are</div>
-
-
-<h2>
-Give your smile the attention it deserves.
-</h2>
-
-
-<p>
-Whether you're due for a cleaning, considering cosmetic treatment,
-or have a dental concern, reach out to Rockwall Dental Care.
-</p>
-
-
-</div>
+        </div>
 
 
-<div class="cta-actions reveal">
+        <div class="cta-actions reveal">
 
+            <a
+                class="btn btn-primary"
+                href="https://www.therockwalldentalcare.com/appointment-request/"
+                target="_blank"
+                rel="noopener"
+            >
+                Request Appointment
+            </a>
 
-<a class="btn btn-primary"
-href="https://www.therockwalldentalcare.com/appointment-request/"
-target="_blank">
-Request Appointment
-</a>
+            <a
+                class="btn btn-secondary"
+                href="tel:+14697691050"
+            >
+                Call (469) 769-1050
+            </a>
 
+            <a
+                class="btn btn-secondary"
+                href="https://maps.app.goo.gl/y71iUdbqg4Xdj4j78"
+                target="_blank"
+                rel="noopener"
+            >
+                Get Directions
+            </a>
 
-<a class="btn btn-secondary"
-href="tel:+14697691050">
-Call (469) 769-1050
-</a>
+        </div>
 
+    </div>
 
-<a class="btn btn-secondary"
-href="https://maps.app.goo.gl/y71iUdbqg4Xdj4j78"
-target="_blank">
-Get Directions
-</a>
-
-
-</div>
-
-
-</div>
 </section>
+
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
 
-<div class="container">
+    <div class="container">
 
-<div class="footer-grid">
-
-<div>
-
-<div class="footer-logo">
-Rockwall Dental Care
-</div>
-
-<p class="footer-desc">
-Family & Cosmetic Dentistry · Rockwall, Texas
-</span>
+        <div class="footer-grid">
 
 
-</div>
+            <div>
+
+                <div class="footer-logo">
+                    Rockwall Dental Care
+                </div>
+
+                <p class="footer-desc">
+                    Gezi Mebratu, DDS, PA — Family and Cosmetic Dentistry.
+                    Compassionate quality care for the Rockwall community.
+                </p>
+
+            </div>
 
 
-</div>
+            <div>
 
+                <h4>
+                    Explore
+                </h4>
+
+                <div class="footer-links">
+
+                    <a href="#care">
+                        Services
+                    </a>
+
+                    <a href="#doctor">
+                        Meet Dr. Mebratu
+                    </a>
+
+                    <a href="#reviews">
+                        Patient Stories
+                    </a>
+
+                    <a
+                        href="https://www.therockwalldentalcare.com/our-practice/"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Our Practice
+                    </a>
+
+                    <a
+                        href="https://www.therockwalldentalcare.com/procedures/"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Procedures
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h4>
+                    Contact
+                </h4>
+
+                <div class="footer-links">
+
+                    <a href="tel:+14697691050">
+                        (469) 769-1050
+                    </a>
+
+                    <a href="mailto:RockwallDentalcare@yahoo.com">
+                        RockwallDentalcare@yahoo.com
+                    </a>
+
+                    <a
+                        href="https://maps.app.goo.gl/y71iUdbqg4Xdj4j78"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        2918 Ridge Road<br>
+                        Rockwall, TX 75032
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Rockwall Dental Care
+            </span>
+
+            <span>
+                Family & Cosmetic Dentistry · Rockwall, Texas
+            </span>
+
+        </div>
+
+    </div>
 
 </footer>
 
 
+<!-- MOBILE BOTTOM ACTIONS -->
+
 <div class="mobile-actions">
 
+    <a href="tel:+14697691050">
+        CALL
+    </a>
 
-<a href="tel:+14697691050">
-CALL
-</a>
+    <a
+        href="https://www.therockwalldentalcare.com/appointment-request/"
+        target="_blank"
+        rel="noopener"
+    >
+        APPOINTMENT
+    </a>
 
-
-<a href="https://www.therockwalldentalcare.com/appointment-request/"
-target="_blank">
-APPOINTMENT
-</a>
-
-
-<a href="https://maps.app.goo.gl/y71iUdbqg4Xdj4j78"
-target="_blank">
-DIRECTIONS
-</a>
-
+    <a
+        href="https://maps.app.goo.gl/y71iUdbqg4Xdj4j78"
+        target="_blank"
+        rel="noopener"
+    >
+        DIRECTIONS
+    </a>
 
 </div>
 
 
 <script>
+
+/* MOBILE MENU */
+
 function toggleMenu(){
-document.getElementById("navLinks").classList.toggle("open");
+
+    const nav = document.getElementById("navLinks");
+    const button = document.querySelector(".menu");
+
+    nav.classList.toggle("open");
+
+    const isOpen = nav.classList.contains("open");
+
+    button.setAttribute(
+        "aria-expanded",
+        isOpen ? "true" : "false"
+    );
+
+    button.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+    );
+
+    button.textContent = isOpen ? "×" : "☰";
 }
 
 
-const observer=new IntersectionObserver((entries)=>{
-entries.forEach(entry=>{
-if(entry.isIntersecting){
-entry.target.classList.add("visible");
-observer.unobserve(entry.target);
+/* CLOSE MENU AFTER CLICK */
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        const nav = document.getElementById("navLinks");
+        const button = document.querySelector(".menu");
+
+        nav.classList.remove("open");
+
+        button.setAttribute("aria-expanded","false");
+        button.setAttribute("aria-label","Open navigation");
+
+        button.textContent = "☰";
+
+    });
+
+});
+
+
+/* SCROLL REVEAL */
+
+const observer = new IntersectionObserver(
+
+    (entries) => {
+
+        entries.forEach(entry => {
+
+            if(entry.isIntersecting){
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold:.12
+    }
+
+);
+
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+
+/* SMOOTH ANCHOR SCROLL */
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+    anchor.addEventListener("click", function(event){
+
+        const targetId = this.getAttribute("href");
+
+        if(targetId === "#"){
+            return;
+        }
+
+        const target = document.querySelector(targetId);
+
+        if(!target){
+            return;
+        }
+
+        event.preventDefault();
+
+        const headerHeight =
+            document.querySelector("header").offsetHeight;
+
+        const targetPosition =
+            target.getBoundingClientRect().top +
+            window.scrollY -
+            headerHeight -
+            15;
+
+        window.scrollTo({
+            top:targetPosition,
+            behavior:"smooth"
+        });
+
+    });
+
+});
+
+
+/* HEADER SHADOW */
+
+const header = document.querySelector("header");
+
+window.addEventListener(
+    "scroll",
+    () => {
+
+        if(window.scrollY > 20){
+
+            header.style.boxShadow =
+                "0 8px 30px rgba(23,37,34,.06)";
+
+        }else{
+
+            header.style.boxShadow = "none";
+
+        }
+
+    },
+    {
+        passive:true
+    }
+);
+
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", event => {
+
+    if(event.key !== "Escape"){
+        return;
+    }
+
+    const nav = document.getElementById("navLinks");
+    const button = document.querySelector(".menu");
+
+    nav.classList.remove("open");
+
+    button.setAttribute("aria-expanded","false");
+    button.setAttribute("aria-label","Open navigation");
+
+    button.textContent = "☰";
+
+});
+
+
+/* REDUCED MOTION */
+
+if(
+    window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches
+){
+
+    document.querySelectorAll(".reveal").forEach(element => {
+        element.classList.add("visible");
+    });
+
 }
-});
-},{threshold:.12});
 
-
-document.querySelectorAll(".reveal").forEach(el=>{
-observer.observe(el);
-});
-
-
-document.querySelectorAll(".nav-links a").forEach(link=>{
-link.addEventListener("click",()=>{
-document.getElementById("navLinks").classList.remove("open");
-});
-});
 </script>
 
-
 </body>
-  </html>
+                  </html>
